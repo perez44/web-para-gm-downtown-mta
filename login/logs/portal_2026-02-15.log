@@ -1,0 +1,5 @@
+2026-02-15 00:10:24 | IP: ::1 | UserID: 104 | Acción: ADMIN_REMOVE_USER_GROUP | Detalles: UserID: 306, GroupID: 2
+2026-02-15 00:10:40 | IP: ::1 | UserID: 104 | Acción: ADMIN_ASSIGN_USER_GROUP | Detalles: UserID: 306, GroupID: 14
+2026-02-15 03:53:31 | IP: ::1 | UserID: 104 | Acción: ADMIN_ASSIGN_USER_GROUP | Detalles: UserID: 254, GroupID: 69
+2026-02-15 03:54:16 | IP: ::1 | UserID: 104 | Acción: ADMIN_ASSIGN_USER_GROUP | Detalles: UserID: 153, GroupID: 69
+2026-02-15 20:07:32 | IP: ::1 | UserID: 104 | Acción: LOGIN_EXITOSO | Detalles: Usuario: yesier

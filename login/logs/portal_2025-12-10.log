@@ -1,0 +1,28 @@
+2025-12-10 01:09:58 | IP: ::1 | UserID: 4 | Acción: LOGIN_EXITOSO | Detalles: Usuario: yesierxz
+2025-12-10 02:07:39 | IP: ::1 | UserID: 4 | Acción: EMAIL_VERIFICADO | Detalles: Email: exe.zip44@gmail.com verificado exitosamente
+2025-12-10 02:07:39 | IP: ::1 | UserID: 4 | Acción: EMAIL_CAMBIADO | Detalles: Email cambiado a: exe.zip44@gmail.com
+2025-12-10 02:15:39 | IP: ::1 | UserID: 4 | Acción: EMAIL_VERIFICADO | Detalles: Email: exe.zip44@gmail.com verificado exitosamente
+2025-12-10 02:15:39 | IP: ::1 | UserID: 4 | Acción: EMAIL_CAMBIADO | Detalles: Email cambiado a: exe.zip44@gmail.com
+2025-12-10 02:19:12 | IP: ::1 | UserID: 4 | Acción: LOGOUT | Detalles: Usuario: yesierxz
+2025-12-10 02:20:02 | IP: ::1 | UserID: 4 | Acción: LOGIN_EXITOSO | Detalles: Usuario: yesierxz
+2025-12-10 03:00:11 | IP: ::1 | UserID: 4 | Acción: EMAIL_VERIFICATION_REQUESTED | Detalles: Usuario verificó su identidad para cambiar correo
+2025-12-10 19:09:55 | IP: ::1 | UserID: 4 | Acción: LOGIN_EXITOSO | Detalles: Usuario: yesierxz
+2025-12-10 19:17:58 | IP: ::1 | UserID: 4 | Acción: LOGOUT | Detalles: Usuario: yesierxz
+2025-12-10 19:20:16 | IP: ::1 | UserID: 4 | Acción: RECUPERACION_SOLICITADA_EMAIL | Detalles: Email: exe.zip44@gmail.com
+2025-12-10 19:20:56 | IP: ::1 | UserID: 4 | Acción: RECUPERACION_SOLICITADA_EMAIL | Detalles: Email: exe.zip44@gmail.com
+2025-12-10 19:24:17 | IP: ::1 | UserID: 4 | Acción: RECUPERACION_SOLICITADA_EMAIL | Detalles: Email: exe.zip44@gmail.com
+2025-12-10 19:24:47 | IP: ::1 | UserID: 4 | Acción: CODIGO_RECUPERACION_VERIFICADO | Detalles: Email: exe.zip44@gmail.com
+2025-12-10 19:25:00 | IP: ::1 | UserID: 4 | Acción: CONTRASEÑA_RECUPERADA_EMAIL | Detalles: Contraseña cambiada por recuperación de email
+2025-12-10 19:25:15 | IP: ::1 | UserID: N/A | Acción: LOGIN_FALLIDO | Detalles: Usuario: yesierxz
+2025-12-10 19:25:21 | IP: ::1 | UserID: N/A | Acción: LOGIN_FALLIDO | Detalles: Usuario: yesierxz
+2025-12-10 19:25:26 | IP: ::1 | UserID: 4 | Acción: LOGIN_EXITOSO | Detalles: Usuario: yesierxz
+2025-12-10 19:26:03 | IP: ::1 | UserID: 4 | Acción: EMAIL_VERIFICATION_REQUESTED | Detalles: Usuario verificó su identidad para cambiar correo
+2025-12-10 19:40:15 | IP: ::1 | UserID: 4 | Acción: ADMIN_SANCION | Detalles: UserID: 4, CharID: 6, Regla: 14, Tjail: 10 minutos
+2025-12-10 19:46:49 | IP: ::1 | UserID: 4 | Acción: ADMIN_SANCION | Detalles: UserID: 4, CharID: 6, Regla: 1, Tjail: 5 minutos
+2025-12-10 20:00:12 | IP: ::1 | UserID: 4 | Acción: ADMIN_SANCION | Detalles: UserID: 4, CharID: 6, Regla: 1, Tjail: 5 minutos
+2025-12-10 20:10:38 | IP: ::1 | UserID: 4 | Acción: LOGIN_EXITOSO | Detalles: Usuario: yesierxz
+2025-12-10 20:12:38 | IP: ::1 | UserID: 4 | Acción: ADMIN_SANCION | Detalles: UserID: 4, CharID: 6, Regla: 1, Tjail: 5 minutos
+2025-12-10 20:19:29 | IP: ::1 | UserID: 4 | Acción: BAN_USUARIO | Detalles: Usuario: 4, Razón: ESTO ES UNA PRUEBA
+2025-12-10 20:20:05 | IP: ::1 | UserID: 4 | Acción: BAN_USUARIO | Detalles: Usuario: 4, Razón: ESTO ES UNA PRUEBA
+2025-12-10 21:54:09 | IP: ::1 | UserID: 4 | Acción: UNBAN_USUARIO | Detalles: Usuario: 4
+2025-12-10 22:25:04 | IP: ::1 | UserID: 4 | Acción: LOGIN_EXITOSO | Detalles: Usuario: yesierxz

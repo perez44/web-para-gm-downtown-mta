@@ -1,0 +1,20 @@
+2026-02-04 19:20:41 | IP: 172.23.112.1 | UserID: N/A | Acción: LOGIN_FALLIDO | Detalles: Usuario: yesier
+2026-02-04 19:22:32 | IP: 172.23.112.1 | UserID: N/A | Acción: LOGIN_FALLIDO | Detalles: Usuario: yesier
+2026-02-04 19:25:20 | IP: 172.23.112.1 | UserID: N/A | Acción: LOGIN_FALLIDO | Detalles: Usuario: yesier
+2026-02-04 19:26:35 | IP: 172.23.112.1 | UserID: N/A | Acción: LOGIN_FALLIDO | Detalles: Usuario: yesier
+2026-02-04 19:28:37 | IP: 172.23.112.1 | UserID: N/A | Acción: LOGIN_FALLIDO | Detalles: Usuario: yesier
+2026-02-04 19:31:12 | IP: 172.23.112.1 | UserID: N/A | Acción: LOGIN_FALLIDO | Detalles: Usuario: yesier
+2026-02-04 19:34:25 | IP: 172.23.112.1 | UserID: N/A | Acción: LOGIN_FALLIDO | Detalles: Usuario: yesier
+2026-02-04 19:34:27 | IP: 172.23.112.1 | UserID: N/A | Acción: LOGIN_FALLIDO | Detalles: Usuario: yesier
+2026-02-04 19:42:35 | IP: 186.80.30.11 | UserID: 104 | Acción: LOGIN_EXITOSO | Detalles: Usuario: yesier
+2026-02-04 19:44:57 | IP: 186.80.30.11 | UserID: 104 | Acción: LOGOUT | Detalles: Usuario: yesier
+2026-02-04 19:46:18 | IP: 186.80.30.11 | UserID: 104 | Acción: LOGIN_EXITOSO | Detalles: Usuario: yesier
+2026-02-04 19:46:51 | IP: 186.80.30.11 | UserID: 104 | Acción: LOGIN_EXITOSO | Detalles: Usuario: yesier
+2026-02-04 20:00:29 | IP: 200.3.145.205 | UserID: 8 | Acción: LOGIN_EXITOSO | Detalles: Usuario: espi0
+2026-02-04 20:02:48 | IP: 200.3.145.205 | UserID: 8 | Acción: LOGIN_EXITOSO | Detalles: Usuario: espi0
+2026-02-04 20:09:18 | IP: 200.3.145.203 | UserID: 8 | Acción: LOGIN_EXITOSO | Detalles: Usuario: espi0
+2026-02-04 20:09:56 | IP: 200.3.145.204 | UserID: 8 | Acción: LOGIN_EXITOSO | Detalles: Usuario: espi0
+2026-02-04 21:58:52 | IP: 186.80.30.11 | UserID: 104 | Acción: ADMIN_CREATE_FACTION | Detalles: Facción: HB, Nombre: Hermandad Brasileña, Tipo: 2
+2026-02-04 22:01:43 | IP: 186.80.30.11 | UserID: 104 | Acción: ADMIN_UPDATE_FACTION | Detalles: FactionID: 35, Tag: HB, Nombre: Hermandad Brasilera
+2026-02-04 22:01:50 | IP: 186.80.30.11 | UserID: 104 | Acción: LOGIN_EXITOSO | Detalles: Usuario: yesier
+2026-02-04 22:03:09 | IP: 186.80.30.11 | UserID: 104 | Acción: ADMIN_UPDATE_FACTION | Detalles: FactionID: 35, Tag: HB, Nombre: Hermandad Brasilera
